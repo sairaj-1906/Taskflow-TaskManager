@@ -158,6 +158,17 @@ class TaskListViewTests(TestCase):
 
 
 class DashboardViewTests(TestCase):
+    def test_home_page_explains_the_app_and_how_to_use_it(self):
+        response = self.client.get(reverse("home"))
+
+        self.assertEqual(response.status_code, 200)
+        self.assertTemplateUsed(response, "home.html")
+        self.assertContains(response, "Make space for")
+        self.assertContains(response, "How it works")
+        self.assertContains(response, "Create your account")
+        self.assertContains(response, "A focused task manager")
+        self.assertContains(response, "Footer navigation")
+
     def test_dashboard_summarizes_progress_and_upcoming_tasks(self):
         user = User.objects.create_user(username="alex", password="test-pass-123")
         today = timezone.localdate()

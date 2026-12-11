@@ -12,6 +12,7 @@ from django.views.generic import (
     DeleteView,
     DetailView,
     ListView,
+    TemplateView,
     UpdateView,
 )
 from .forms import SignUpForm, TaskForm
@@ -20,6 +21,10 @@ from .querysets import SORT_CHOICES, order_tasks
 
 
 # =============== Authentication views ===============
+class HomeView(TemplateView):
+    template_name = "home.html"
+
+
 class SignUpView(View):
     """Public registration view. Anyone can create an account"""
 

@@ -1,0 +1,115 @@
+{% extends "base.html" %}
+{% block title %}Taskflow — Make space for what matters{% endblock %}
+{% block content %}
+<section class="home-hero">
+  <div class="home-hero-copy">
+    <span class="live-badge"><span class="live-dot" aria-hidden="true"></span> A clearer way to manage your work</span>
+    <h1>Make space for<br /><span>what matters.</span></h1>
+    <p>
+      Taskflow keeps your priorities, deadlines, and progress in one focused workspace.
+      Plan the work, stay on track, and celebrate every finished task.
+    </p>
+    <div class="hero-actions">
+      {% if user.is_authenticated %}
+      <a href="{% url 'dashboard' %}" class="btn btn-primary">Open your dashboard</a>
+      {% else %}
+      <a href="{% url 'signup' %}" class="btn btn-primary">Get started for free</a>
+      <a href="{% url 'login' %}" class="btn btn-quiet">Sign in</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="home-preview" aria-label="Taskflow dashboard preview">
+    <div class="preview-topbar">
+      <span class="preview-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span>My workspace</span>
+      <span class="preview-avatar" aria-hidden="true">TF</span>
+    </div>
+    <div class="preview-content">
+      <div class="preview-heading">
+        <div><span>Today</span><strong>Good work starts here.</strong></div>
+        <span class="preview-add" aria-hidden="true">＋</span>
+      </div>
+      <div class="preview-stats">
+        <span><small>Open</small><strong>8</strong></span>
+        <span><small>Due soon</small><strong>3</strong></span>
+        <span><small>Complete</small><strong>64%</strong></span>
+      </div>
+      <div class="preview-task">
+        <span class="preview-check" aria-hidden="true">✓</span>
+        <div><strong>Prepare launch checklist</strong><small>High priority · Due today</small></div>
+        <span class="preview-tag">Launch</span>
+      </div>
+      <div class="preview-task">
+        <span class="preview-check empty" aria-hidden="true"></span>
+        <div><strong>Review project feedback</strong><small>Medium priority · Tomorrow</small></div>
+        <span class="preview-tag">Review</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="home-section" id="features" aria-labelledby="features-heading">
+  <div class="section-heading">
+    <span>Everything in one place</span>
+    <h2 id="features-heading">A simple system for meaningful progress</h2>
+    <p>Taskflow gives you the tools to organize work without getting in the way.</p>
+  </div>
+  <div class="feature-grid">
+    <article class="feature-card">
+      <span class="feature-icon aqua" aria-hidden="true">✓</span>
+      <h3>Plan with clarity</h3>
+      <p>Add priorities, due dates, categories, and tags so every task has the context it needs.</p>
+    </article>
+    <article class="feature-card">
+      <span class="feature-icon magenta" aria-hidden="true">⌕</span>
+      <h3>Find anything fast</h3>
+      <p>Search your tasks and filter by status, priority, category, or tag in a few clicks.</p>
+    </article>
+    <article class="feature-card">
+      <span class="feature-icon aqua" aria-hidden="true">◷</span>
+      <h3>Never miss a deadline</h3>
+      <p>See due-soon and overdue work at a glance, with deadline alerts to keep momentum.</p>
+    </article>
+    <article class="feature-card">
+      <span class="feature-icon magenta" aria-hidden="true">◐</span>
+      <h3>See your progress</h3>
+      <p>Use your dashboard to understand what is open, what is complete, and where to focus next.</p>
+    </article>
+  </div>
+</section>
+
+<section class="home-section how-section" id="how-it-works" aria-labelledby="how-heading">
+  <div class="section-heading">
+    <span>How it works</span>
+    <h2 id="how-heading">From idea to done in three steps</h2>
+  </div>
+  <ol class="steps-list">
+    <li>
+      <span>01</span>
+      <div><h3>Create your account</h3><p>Sign up with a username and password to create your private workspace.</p></div>
+    </li>
+    <li>
+      <span>02</span>
+      <div><h3>Add and organize tasks</h3><p>Create tasks, set priorities and dates, then add categories or tags for easy sorting.</p></div>
+    </li>
+    <li>
+      <span>03</span>
+      <div><h3>Focus and finish</h3><p>Use filters and your dashboard to choose what matters next, then mark work complete.</p></div>
+    </li>
+  </ol>
+</section>
+
+<section class="home-cta">
+  <div>
+    <span>Ready to get organized?</span>
+    <h2>Your next focused day starts here.</h2>
+    <p>Create a free account and turn your task list into a clear plan.</p>
+  </div>
+  {% if user.is_authenticated %}
+  <a href="{% url 'task_create' %}" class="btn btn-primary">Create a task</a>
+  {% else %}
+  <a href="{% url 'signup' %}" class="btn btn-primary">Create your account</a>
+  {% endif %}
+</section>
+{% endblock %}

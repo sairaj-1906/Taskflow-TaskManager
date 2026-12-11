@@ -5,7 +5,8 @@ from . import views
 urlpatterns = [
     path("api/tasks/", TaskCollectionAPI.as_view(), name="api_task_list"),
     path("api/tasks/<int:pk>/", TaskDetailAPI.as_view(), name="api_task_detail"),
-    path("", views.DashboardView.as_view(), name="dashboard"),
+    path("", views.HomeView.as_view(), name="home"),
+    path("dashboard/", views.DashboardView.as_view(), name="dashboard"),
     path("tasks/", views.TaskListView.as_view(), name="task_list"),
     path("tasks/new/", views.TaskCreateView.as_view(), name="task_create"),
     path("tasks/<int:pk>/", views.TaskDetailView.as_view(), name="task_detail"),
