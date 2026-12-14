@@ -10,7 +10,7 @@ A clean, fast and secure task manager built with **Django**, featuring user acco
 
 <br />
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-4f46e5?style=for-the-badge&logo=vercel&logoColor=white)](https://task-manager-two-dusky-41.vercel.app/login/?next=/)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-4f46e5?style=for-the-badge&logo=vercel&logoColor=white)](https://task-manager-two-dusky-41.vercel.app/)
 [![Source Code](https://img.shields.io/badge/GitHub-Source_Code-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sairaj-1906/Task-Manager)
 
 ![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -49,7 +49,7 @@ A clean, fast and secure task manager built with **Django**, featuring user acco
 
 The project is built with Django's batteries-included approach (authentication, ORM, templating, security middleware) and is deployed to production with a managed PostgreSQL database.
 
-> **Try it now:** [task-manager-two-dusky-41.vercel.app](https://task-manager-two-dusky-41.vercel.app/login/?next=/)
+> **Try it now:** [task-manager-two-dusky-41.vercel.app](https://task-manager-two-dusky-41.vercel.app/)
 
 ---
 

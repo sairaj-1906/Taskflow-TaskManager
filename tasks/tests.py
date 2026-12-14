@@ -159,7 +159,7 @@ class TaskListViewTests(TestCase):
 
 class DashboardViewTests(TestCase):
     def test_home_page_explains_the_app_and_how_to_use_it(self):
-        response = self.client.get(reverse("home"))
+        response = self.client.get("/")
 
         self.assertEqual(response.status_code, 200)
         self.assertTemplateUsed(response, "home.html")
