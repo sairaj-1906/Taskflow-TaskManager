@@ -49,7 +49,7 @@ A clean, fast and secure task manager built with **Django**, featuring user acco
 
 The project is built with Django's batteries-included approach (authentication, ORM, templating, security middleware) and is deployed to production with a managed PostgreSQL database.
 
-> **Try it now:** [task-manager-seven-snowy-88.vercel.app](https://task-manager-seven-snowy-88.vercel.app/)
+> **Try it now:** [task-manager-seven-snowy-88.vercel.app](https://task-manager-two-dusky-41.vercel.app/)
 
 ---
 
@@ -306,7 +306,7 @@ Contributions, issues and feature requests are welcome!
 **Sairaj**
 
 - GitHub: [@sairaj-1906](https://github.com/sairaj-1906)
-- Live project: [Taskflow](https://task-manager-seven-snowy-88.vercel.app/)
+- Live project: [Taskflow](https://task-manager-two-dusky-41.vercel.app/)
 
 ---
 
